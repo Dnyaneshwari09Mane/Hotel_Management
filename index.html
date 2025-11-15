@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hotel Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Hotel <span>Horizon</span></h1>
+        <p class="tag">Comfort • Luxury • Care</p>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn-cta" href="#booking">Book Now</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h2>Welcome to Hotel Horizon</h2>
+        <p>Experience modern comfort with warm hospitality. Book your stay with easy online management — static demo UI.</p>
+        <a class="btn-primary" href="#booking">Check Availability</a>
+      </div>
+      <div class="hero-cards">
+        <article class="card">
+          <h3>Deluxe Room</h3>
+          <p>King bed • Sea view • Free Wi‑Fi</p>
+        </article>
+        <article class="card">
+          <h3>Suite</h3>
+          <p>Private lounge • Breakfast • City view</p>
+        </article>
+        <article class="card">
+          <h3>Family Room</h3>
+          <p>2 beds • Spacious • Child-friendly</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="features container">
+    <div class="feature">
+      <h4>Easy Management</h4>
+      <p>Simple pages to manage rooms, services and bookings (frontend only).</p>
+    </div>
+    <div class="feature">
+      <h4>Responsive Design</h4>
+      <p>Looks good on mobile, tablet and desktop.</p>
+    </div>
+    <div class="feature">
+      <h4>Attractive UI</h4>
+      <p>Modern layout with clean typography and calls-to-action.</p>
+    </div>
+  </section>
+
+  <section id="booking" class="booking container">
+    <h3>Book a Room (Demo)</h3>
+    <form class="booking-form" onsubmit="return false;">
+      <div class="row">
+        <label>Full name <input type="text" placeholder="Your name" required></label>
+        <label>Email <input type="email" placeholder="you@mail.com" required></label>
+      </div>
+      <div class="row">
+        <label>Check-in <input type="date" required></label>
+        <label>Check-out <input type="date" required></label>
+      </div>
+      <div class="row">
+        <label>Room type
+          <select>
+            <option>Deluxe</option>
+            <option>Suite</option>
+            <option>Family</option>
+          </select>
+        </label>
+        <button class="btn-primary" type="submit">Request Booking</button>
+      </div>
+      <p class="small">* This is a static frontend demo — form does not submit to a server.</p>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Hotel Horizon</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy</a> | <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
